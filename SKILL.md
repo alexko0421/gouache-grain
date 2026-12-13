@@ -99,6 +99,8 @@ Aspect ratio {ratio}.
 
 ## 7. Render
 
+If you have an image generation tool yourself (for example, running inside Codex), call it directly with the prompt from step 6 and save the result. Otherwise run:
+
 ```bash
 cd <output dir> && codex exec --skip-git-repo-check -s workspace-write -c model_reasoning_effort=low - <<'EOF'
 Use the image generation tool to create the image below and save it as <name>.png in the current directory.
