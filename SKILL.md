@@ -43,6 +43,8 @@ Prompts go in English.
 
 `{viewpoint}`: food and objects → `top-down, objects floating with no ground`; buildings and stalls → `straight-on from the front, floating with no ground`.
 
+In `{subject}`, name 2–4 parts that have their own surface texture: a material (red brick, carved stone, bamboo, woven rattan, wooden shutters) or a small piece (an iron gate, a bicycle, a spoon, a basket). Never describe the subject only by its outline ("a tall twisted tower", "white sail canopies"). Why: tested on five Guangzhou landmarks with the same template, the one whose subject named red brick, an iron gate, a balcony and a bicycle (东山) came out full of detail and was the author's favorite; the ones named only by shape (Canton Tower, Haixinsha) came out thin. Name materials and parts, never look words.
+
 ```
 A hand-painted gouache illustration of {subject: what and how many, e.g. "two small porcelain bowls of Cantonese double-skin milk pudding, one topped with red beans, and a porcelain spoon"}, 3 to 7 small objects floating on mostly empty paper, covering at most a third of the canvas.
 Viewpoint: {viewpoint}.
