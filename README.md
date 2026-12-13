@@ -2,9 +2,9 @@
 
 中文 · [English](README.en.md)
 
-一个画插画的 skill：水粉笔触、油画棒式的碎边、整张图一层胶片颗粒、重复的物件带镜头模糊，配色是奶油纸加一个冷色和一个暖色。
+一个画插画的 skill：水粉笔触、油画棒式的碎边、整张图一层胶片颗粒，配色是奶油纸加一个冷色和一个暖色。分三个模式，说模式名就画那一种，不说就用小插画。
 
-| 疏 Sparse | 枱面 Spread | 中 Mid |
+| 小插画 | 杂志 | 海报 |
 |---|---|---|
 | ![](references/samples/sparse-double-skin-milk.jpg) | ![](references/samples/spread-guangzhou-table.jpg) | ![](references/samples/mid-runners-promenade.jpg) |
 
@@ -16,7 +16,7 @@
 帮我安装这个 skill：https://github.com/alexko0421/gouache-grain
 ```
 
-装好后输入 `/gouache-grain`，再说你想画什么，例如「/gouache-grain 画一桌广州早茶」。
+装好后输入 `/gouache-grain`，再说模式和想画什么，例如「/gouache-grain 杂志 画一桌广州早茶」、「/gouache-grain 小插画 画一碗双皮奶」。
 
 ## 灵感
 

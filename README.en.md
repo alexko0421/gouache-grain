@@ -2,9 +2,9 @@
 
 [中文](README.md) · English
 
-An illustration skill. Gouache brushstrokes, oil-pastel edges, film grain over the whole picture and lens blur on repeated objects, all on cream paper with one cool color and one warm color.
+An illustration skill. Gouache brushstrokes, oil-pastel edges and film grain over the whole picture, on cream paper with one cool color and one warm color. It has three modes: name one and it draws in that look; name none and it uses the spot illustration.
 
-| Sparse | Spread | Mid |
+| Spot illustration 小插画 | Magazine 杂志 | Poster 海报 |
 |---|---|---|
 | ![](references/samples/sparse-double-skin-milk.jpg) | ![](references/samples/spread-guangzhou-table.jpg) | ![](references/samples/mid-runners-promenade.jpg) |
 
@@ -16,7 +16,7 @@ Send this to Codex and it will install the skill:
 Install this skill: https://github.com/alexko0421/gouache-grain
 ```
 
-Then type `/gouache-grain` and say what you want to draw, for example "/gouache-grain a table of Cantonese dim sum".
+Then type `/gouache-grain`, a mode and what you want to draw, for example "/gouache-grain 杂志 a table of Cantonese dim sum" or "/gouache-grain 小插画 a bowl of double-skin milk".
 
 ## Inspiration
 
