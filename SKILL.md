@@ -68,10 +68,12 @@ One ground plane only, seen from above: no sky, no horizon, no sun, no distant s
 Fine film grain and paper texture over the whole image, including blurred areas.
 The nearest one is sharp; those behind are heavily blurred with slight motion blur in one direction.
 Flat diffuse light. Highlights are a few short white dry-brush strokes. Shadows are flat darker shapes, no soft gradients.
-Figures painted like objects: faces are flat shapes with two to four strokes for features, no detailed eyes, no realistic portrait. Adult proportions. Not a children's book, not cute.
+Figures painted like objects: faces are flat shapes with a pair of small simple eyes (two small dark dots or short strokes) and one or two strokes for brows and mouth; no big eyes, no eyelashes, no realistic portrait. Adult proportions. Not a children's book, not cute.
 No text, no letters, no logos, no border.
 Aspect ratio 4:5.
 ```
+
+Faces get small eyes. Why: with no eyes at all the figures looked lifeless and strange (Alex, 12-12, juice poster); the size limit keeps them away from the picture-book look.
 
 ## Render
 
