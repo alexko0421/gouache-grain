@@ -2,11 +2,11 @@
 
 中文 · [English](README.en.md)
 
-一个画插画的 skill：水粉笔触、油画棒式的碎边、整张图一层胶片颗粒，配色是奶油纸加一个冷色和一个暖色。分两个模式，说模式名就画那一种，不说就用小插画。
+一个画插画的 skill：水粉笔触、油画棒式的碎边、整张图一层胶片颗粒，配色是奶油纸加一个冷色和一个暖色。分三个模式，说模式名就画那一种，不说就用小插画。
 
-| 小插画 | 杂志 |
-|---|---|
-| ![](references/samples/sparse-double-skin-milk.jpg) | ![](references/samples/spread-guangzhou-table.jpg) |
+| 小插画 | 杂志 | 海报 |
+|---|---|---|
+| ![](references/samples/sparse-double-skin-milk.jpg) | ![](references/samples/spread-guangzhou-table.jpg) | ![](references/samples/poster-cbd-walkers.jpg) |
 
 ## 在 Codex 使用
 
