@@ -2,7 +2,7 @@
 
 [中文](README.md) · English
 
-An illustration skill. Gouache brushstrokes, oil-pastel edges and film grain over the whole picture, on cream paper with one cool color and one warm color. It has three modes: name one and it draws in that look; name none and it uses the spot illustration.
+An illustration skill. Gouache brushstrokes, oil-pastel edges and film grain over the whole picture, on cream paper, everything in its own colors, muted and chalky. It has three modes: name one and it draws in that look; name none and it uses the spot illustration.
 
 | Spot illustration 小插画 | Magazine 杂志 | Poster 海报 |
 |---|---|---|
