@@ -2,9 +2,9 @@
 
 一个画插画的 skill：水粉笔触、油画棒式的碎边、整张图一层胶片颗粒、重复的物件带镜头模糊，配色是奶油纸加一个冷色和一个暖色。
 
-| 满 Full | 枱面 Spread | 中 Mid | 疏 Sparse |
-|---|---|---|---|
-| ![](references/samples/full-dim-sum-steamers.jpg) | ![](references/samples/spread-guangzhou-table.jpg) | ![](references/samples/mid-runners-promenade.jpg) | ![](references/samples/sparse-lemon-tea.jpg) |
+| 疏 Sparse | 枱面 Spread | 中 Mid |
+|---|---|---|
+| ![](references/samples/sparse-double-skin-milk.jpg) | ![](references/samples/spread-guangzhou-table.jpg) | ![](references/samples/mid-runners-promenade.jpg) |
 
 ## 在 Codex 使用
 
