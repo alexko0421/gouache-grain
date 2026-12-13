@@ -1,5 +1,7 @@
 # 颗粒水粉 gouache-grain
 
+中文 · [English](README.en.md)
+
 一个画插画的 skill：水粉笔触、油画棒式的碎边、整张图一层胶片颗粒、重复的物件带镜头模糊，配色是奶油纸加一个冷色和一个暖色。
 
 | 疏 Sparse | 枱面 Spread | 中 Mid |
