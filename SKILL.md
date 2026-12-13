@@ -77,7 +77,10 @@ Aspect ratio {4:5 unless the user asks otherwise}.
 
 Filling `{6 to 12 items}`: at most 3 items carry pattern or ornament (patterned porcelain, embroidery, carving, beads, fur). Every other item has a plain surface: food, bamboo, plain clay, wood, cloth, paper. Split the big items between the cool and the warm, so neither one covers more than about half the picture. Why: the dim sum table looked calm because buns, dumplings and steamers are plain and the pattern sits only on the plates. The Guangzhou culture table used ten ornate items, nearly all red, and the author found it beautiful but too busy (乱). The 小插画 rule about naming textured parts does not apply here: on a crowded table, detail on every item turns into noise.
 
-For a non-food collection (a market, a street), replace "a table crowded with different dishes" with "crowded with different {things}", "chopsticks, cups and spoons" with small things of that scene, and "plates, cups, the table" with the containers and ground of that scene; for "teapots and steamers" name its tallest things.
+For a non-food theme (local culture, a hobby, a city), paint one moment, not a collection:
+- One hero: the single strongest symbol of the theme. Plus 1 or 2 companions that would really sit next to it at that same moment (lion dance head → its drum and sticks, scraps of red firecracker paper). Never add a symbol from another occasion just because it also says the theme.
+- Replace "a table crowded with different dishes: {6 to 12 items}, each appearing once or twice, with chopsticks, cups and spoons between them, filling the frame edge to edge." with "one moment on a table: {hero} as the clear main subject in the middle distance, with {companions}, one of them overlapping the near edge of the frame; about a third of the table is left bare." Replace "plates, cups, the table" with "the table and the ground", "the food" with "the objects", and "teapots and steamers" with the hero.
+- Why: tested with ten, eight and five Guangzhou symbols (lion head, kapok, Guangcai plate, fan, lychees). Each round was less crowded, but the author still found it strange and airless: things from different occasions placed side by side, all the same distance from the eye, no bare table. Restraint is choosing one story; the near companion and the bare table give the layering and the air.
 
 ### 海报
 
