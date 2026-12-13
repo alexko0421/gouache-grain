@@ -8,11 +8,13 @@
 
 ## 在 Codex 使用
 
-```bash
-git clone https://github.com/alexko0421/gouache-grain ~/.codex/skills/gouache-grain
+把这句发给 Codex，它会自己装好：
+
+```
+帮我安装这个 skill：https://github.com/alexko0421/gouache-grain
 ```
 
-然后在 Codex 里说「用颗粒水粉画一张……」。
+装好后输入 `$gouache-grain`，再说你想画什么，例如「$gouache-grain 画一桌广州早茶」。
 
 ## 灵感
 
