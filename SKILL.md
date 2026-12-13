@@ -43,10 +43,12 @@ Prompts go in English.
 
 `{viewpoint}`: food and objects → `top-down, objects floating with no ground`; buildings and stalls → `straight-on from the front, floating with no ground`.
 
+Size: about half the canvas. Why: the limit was a third, and the author kept preferring renders that broke it — 东山, and a wonton noodle bowl at about half the canvas where the shrimp shows through the skin and the broth reads as liquid. At a third, the same bowl was too far away to see the broth; the bigger bowl looked richer and more comfortable.
+
 In `{subject}`, name 2–4 parts that have their own surface texture: a material (red brick, carved stone, bamboo, woven rattan, wooden shutters) or a small piece (an iron gate, a bicycle, a spoon, a basket). Never describe the subject only by its outline ("a tall twisted tower", "white sail canopies"). Why: tested on five Guangzhou landmarks with the same template, the one whose subject named red brick, an iron gate, a balcony and a bicycle (东山) came out full of detail and was the author's favorite; the ones named only by shape (Canton Tower, Haixinsha) came out thin. Name materials and parts, never look words.
 
 ```
-A hand-painted gouache illustration of {subject: what and how many, e.g. "two small porcelain bowls of Cantonese double-skin milk pudding, one topped with red beans, and a porcelain spoon"}, 3 to 7 small objects floating on mostly empty paper, covering at most a third of the canvas.
+A hand-painted gouache illustration of {subject: what and how many, e.g. "two small porcelain bowls of Cantonese double-skin milk pudding, one topped with red beans, and a porcelain spoon"}, 3 to 7 objects floating on empty paper, covering about half of the canvas.
 Viewpoint: {viewpoint}.
 Palette strictly limited to: warm cream paper (#F4F0E8), {cool name} ({cool hex}), {warm name} ({warm hex}), dark brown (#6E3A24). No black, no pure white areas, no other hues.
 Opaque gouache with visible directional brush strokes and flat color fills. No outlines, not even on glass: transparent things are shown by color shifts and white highlight strokes. Edges dry and broken like oil pastel.
@@ -124,7 +126,7 @@ Fail it if it does not look like the same hand as the sample: stroke size, surfa
 2. Smooth vector or airbrushed fills; no brush direction visible.
 3. Grain missing.
 4. More than one cool or one warm family (杂志: judge plates, table and ground only; food is exempt).
-5. 小插画: objects over a third of the canvas, or any blur. 杂志 food table: fewer than 6 different items. 杂志 non-food: more than 3 items, or items from different moments. 海报: nearest figure over half the frame height, no blur behind, or no building or large object cutting into the frame.
+5. 小插画: objects over about half the canvas, so the free paper margin is gone, or any blur. 杂志 food table: fewer than 6 different items. 杂志 non-food: more than 3 items, or items from different moments. 海报: nearest figure over half the frame height, no blur behind, or no building or large object cutting into the frame.
 6. Cute picture-book faces or realistic portraits.
 7. Letters, logos, sky, horizon or distant scenery.
 
