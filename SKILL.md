@@ -37,7 +37,7 @@ Why: a full pattern fights any text laid over it; a sparse doodle can't carry a 
 |---|---|---|---|---|
 | Repeats | 9–20 of ONE subject type | 6–12 DIFFERENT items, each once or twice, plus small table things (chopsticks, cups, spoons) | 3–7, one clearly nearest and largest | 3–7 small objects, max 2 types |
 | Coverage | edge to edge, subjects cropped by the frame | edge to edge on one table, items cropped by the frame | subject cluster ~60% of frame | objects ≤ 35% of canvas, rest is empty paper |
-| Viewpoint | top-down or steep overhead (45–70°) | flat overhead like a map: plates are perfect circles | looking down 30–45°, so no horizon shows | straight-on or top-down, floating, no ground |
+| Viewpoint | top-down or steep overhead (45–70°) | steep overhead, about 60°: teapots and steamers show a little of their sides | looking down 30–45°, so no horizon shows | straight-on or top-down, floating, no ground |
 | Lens (step 4) | edge falloff | edge falloff | background blur | none |
 
 - Full, Spread and Mid: one ground plane only (table, water, road, field, floor). Sparse: bare paper, no ground. Never sky, horizon, sun, or distant scenery. Why: none of the nine sources shows a horizon (A paints only the ground, B is haze, C is bare paper). Tested: "runners on a harbour" got sky, sun, hills and a town all three times, and the picture turned into a travel postcard.
@@ -58,7 +58,7 @@ Measured from the sources. Pick the subject's real color first; it becomes the c
 
 - Full and Mid: dominant color 50–60% of area, second 20–30%, paper 10–25%.
 - Sparse: paper ≥ 65%.
-- Spread: every item is painted inside the same palette, even when its real color is outside it. Greens → deep green `#476150`, yellows and golds → the warm or paper, pinks → a lighter mix of the warm. Name each off-palette item and its target color in the prompt. Why: a table of different dishes in their real colors becomes a food photo; one shared palette is what keeps it in the family. Tested: a general mapping sentence left choy sum bright green and chicken gold; naming "the choy sum … dull deep green, never bright green; the chicken is cream, never gold" fixed both.
+- Spread: the food keeps its natural colors (bright greens, golds, pinks), painted in the same muted, chalky gouache. Plates, cups, the table and the ground still use only paper + one cool + one warm + ink. Why: the author compared two versions of the same Guangzhou table — food forced into the palette and laid out flat like a map, versus natural food colors seen at an angle — and chose the natural-color, angled one (`references/samples/spread-guangzhou-table.jpg`).
 - Deep green `#476150` may join any cool as a shadow tone; it does not count as a second cool.
 - Ink brown may fill large areas when the subject itself is brown (wood, bamboo, bread, skin, soil); it still is not an extra hue. Tested: bamboo steamers took ~40% brown and still read as the family.
 - Never: pure black, pure white areas, neon, purple, a second warm, a gradient across the canvas. White appears only as highlight strokes, ≤ 2% of area. Why: every source holds to one cool against one warm on cream; a third hue is the fastest way to lose the family resemblance.
@@ -84,8 +84,8 @@ Image prompts go in English. Name each color in words AND hex; models follow wor
 
 ```
 A hand-painted gouache illustration of {subject}, {density: "repeated edge to edge, 9 to 20 of them, every one slightly different" | Spread "a table crowded with different dishes: {list 6 to 12 items}, each appearing once or twice, with chopsticks, cups and spoons between them, filling the frame edge to edge" | "3 to 7 of them, one clearly nearest, the nearest shown whole and under half the image height, with open ground around it" | "3 to 7 small objects floating on mostly empty paper, covering at most a third of the canvas"}.
-Viewpoint: {viewpoint from step 2; Spread: "flat overhead like a map, camera pointing straight down; every plate is a perfect circle"}.
-Palette strictly limited to: warm cream paper ({paper hex}), {cool name} ({hex}), {warm name} ({hex}), dark brown ({ink hex}). {Spread only: "The {green items} are painted dull deep green (#476150), never bright green. The {yellow or gold items} are cream, never yellow or gold."} No black, no pure white areas, no other hues.
+Viewpoint: {viewpoint from step 2; Spread: "steep overhead view, about 60 degrees, so teapots and steamers show a little of their sides"}.
+Palette strictly limited to: warm cream paper ({paper hex}), {cool name} ({hex}), {warm name} ({hex}), dark brown ({ink hex}). {Full, Mid, Sparse: "No black, no pure white areas, no other hues." | Spread: "Plates, cups, the table and the ground use only these colors; the food keeps its natural colors, painted muted and chalky. No black, no pure white areas."}
 Opaque gouache with visible directional brush strokes and flat color fills. No outlines, not even on glass: transparent things are shown by color shifts and white highlight strokes. Edges dry and broken like oil pastel.
 {arrangement, Full, Spread and Mid only: "Staggered overlapping arrangement, sizes vary slightly, never in rows or a grid."}
 {ground: Full, Spread and Mid "One ground plane only, seen from above: no sky, no horizon, no sun, no distant scenery." | Sparse "Bare paper background: no ground, no scenery."}
@@ -112,11 +112,11 @@ Never pass `references/sources/*` to `-i`. Why: the generator copies subject and
 
 ## 8. Check — open the image and fail it on any of these
 
-1. More than one cool family or more than one warm family visible.
+1. More than one cool family or more than one warm family visible (Spread: judge plates, cups, table and ground only; the food is exempt).
 2. Outlines around shapes, including a drawn rim on glass.
 3. Smooth vector or airbrushed fills; no brush direction visible at 100% zoom.
 4. Grain missing in the blurred zones, or missing altogether.
-5. Full: two repeats identical. Spread: fewer than 6 different items, or one item more than twice, or an item in a color outside the palette. Mid: nearest figure over half the frame height. Sparse: objects cover more than 35%, or any blur.
+5. Full: two repeats identical. Spread: fewer than 6 different items, or one item more than twice. Mid: nearest figure over half the frame height. Sparse: objects cover more than 35%, or any blur.
 6. Faces that are cute (picture-book) or realistic (portrait shading, detailed eyes); objects with faces; Full or Mid repeats lined up in a grid.
 7. Any letters or logos.
 8. Sky, horizon, sun or distant scenery visible.
