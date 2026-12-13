@@ -14,7 +14,7 @@
 帮我安装这个 skill：https://github.com/alexko0421/gouache-grain
 ```
 
-装好后输入 `$gouache-grain`，再说你想画什么，例如「$gouache-grain 画一桌广州早茶」。
+装好后输入 `/gouache-grain`，再说你想画什么，例如「/gouache-grain 画一桌广州早茶」。
 
 ## 灵感
 
