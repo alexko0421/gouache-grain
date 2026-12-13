@@ -75,6 +75,8 @@ No text, no letters, no logos, no border.
 Aspect ratio {4:5 unless the user asks otherwise}.
 ```
 
+Filling `{6 to 12 items}`: at most 3 items carry pattern or ornament (patterned porcelain, embroidery, carving, beads, fur). Every other item has a plain surface: food, bamboo, plain clay, wood, cloth, paper. Split the big items between the cool and the warm, so neither one covers more than about half the picture. Why: the dim sum table looked calm because buns, dumplings and steamers are plain and the pattern sits only on the plates. The Guangzhou culture table used ten ornate items, nearly all red, and the author found it beautiful but too busy (乱). The 小插画 rule about naming textured parts does not apply here: on a crowded table, detail on every item turns into noise.
+
 For a non-food collection (a market, a street), replace "a table crowded with different dishes" with "crowded with different {things}", "chopsticks, cups and spoons" with small things of that scene, and "plates, cups, the table" with the containers and ground of that scene; for "teapots and steamers" name its tallest things.
 
 ### 海报
