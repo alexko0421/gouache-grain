@@ -1,23 +1,23 @@
 ---
 name: gouache-grain
-description: A hand-painted gouache illustration style 「颗粒水粉」 with three named modes — 小插画 (spot illustration, like the double-skin milk), 杂志 (magazine table spread, like the dim sum table) and 海报 (poster with figures and motion blur, like the runners). Oil-pastel edges, film grain, cream paper with one cool and one warm. Use whenever the user asks for an illustration, cover, poster, spot illustration, slide image or any generated picture "in this style", 「呢种风格」, 「颗粒水粉」, 「小插画」, 「杂志」, 「海报」, 「双皮奶嗰种」, 「饮茶枱嗰种」, 「跑步嗰种」, or asks for images with a warm hand-made feel. Covers making images only, not UI.
+description: A hand-painted gouache illustration style 「颗粒水粉」 with two named modes — 小插画 (spot illustration, like the double-skin milk) and 杂志 (magazine table spread, like the dim sum table). Oil-pastel edges, film grain, cream paper with one cool and one warm. Use whenever the user asks for an illustration, cover, poster, spot illustration, slide image or any generated picture "in this style", 「呢种风格」, 「颗粒水粉」, 「小插画」, 「杂志」, 「双皮奶嗰种」, 「饮茶枱嗰种」, or asks for images with a warm hand-made feel. Covers making images only, not UI.
 ---
 
 # 颗粒水粉 gouache-grain
 
-Three modes. Each mode is one sample image and the exact prompt that made it. The user's request changes only the subject; it never changes the look.
+Two modes. Each mode is one sample image and the exact prompt that made it. The user's request changes only the subject; it never changes the look.
 
 | Mode | Sample | Looks like |
 |---|---|---|
 | **小插画** (default) | `references/samples/sparse-double-skin-milk.jpg` | 1–7 small things on mostly empty paper, oil-pastel edges, textured strokes on every surface, no blur |
 | **杂志** | `references/samples/spread-guangzhou-table.jpg` | a table crowded with different dishes, about 60° from above, food in its natural colors, edges dissolving into blur |
-| **海报** | `references/samples/mid-runners-promenade.jpg` | 3–7 figures on one ground plane, the nearest sharp, the rest in motion blur, long flat shadows |
 
 Why modes: the author likes all three looks, but when one skill blended them and picked the look from "where the image is used", a new request kept landing in the wrong look (a street scene turned into a retro poster). Each mode now has a fixed prompt, so the look stays put.
 
 ## 1. Pick the mode
 
-- The user names a mode (小插画 / 杂志 / 海报, or 双皮奶 / 饮茶枱 / 跑步嗰种) → use it.
+- The user names a mode (小插画 / 杂志, or 双皮奶 / 饮茶枱) → use it.
+- The user asks for a poster or for people in motion → there is no poster mode. Use 杂志 "one moment" with one or two small figures as companions. Why: a 海报 mode (figures on a ground plane with motion blur) was removed after its renders were the weakest every time — tiny figures on a wide empty floor, faces drifting toward realistic portraits — and the author called it ugly.
 - No mode named → 小插画. Say in one line which mode you used, so the user can ask for another.
 - Never mix modes in one image.
 
@@ -82,25 +82,6 @@ For a non-food theme (local culture, a hobby, a city), paint one moment, not a c
 - Replace "a table crowded with different dishes: {6 to 12 items}, each appearing once or twice, with chopsticks, cups and spoons between them, filling the frame edge to edge." with "one moment on a table: {hero} as the clear main subject in the middle distance, with {companions}, one of them overlapping the near edge of the frame; about a third of the table is left bare." Replace "plates, cups, the table" with "the table and the ground", "the food" with "the objects", and "teapots and steamers" with the hero.
 - Why: tested with ten, eight and five Guangzhou symbols (lion head, kapok, Guangcai plate, fan, lychees). Each round was less crowded, but the author still found it strange and airless: things from different occasions placed side by side, all the same distance from the eye, no bare table. Restraint is choosing one story; the near companion and the bare table give the layering and the air.
 
-### 海报
-
-```
-A hand-painted gouache illustration of {figures and place, e.g. "long-distance runners on a harbour promenade at dawn"}, 3 to 7 of them, one clearly nearest, the nearest shown whole and under half the image height, with open ground around it.
-Viewpoint: looking down at 30 to 45 degrees, so no horizon shows.
-Palette strictly limited to: warm cream paper (#E8DFD0), {cool name} ({cool hex}), {warm name} ({warm hex}), dark brown (#6E3A24). No black, no pure white areas, no other hues.
-Opaque gouache with visible directional brush strokes and flat color fills. No outlines, not even on glass: transparent things are shown by color shifts and white highlight strokes. Edges dry and broken like oil pastel.
-Staggered overlapping arrangement, sizes vary slightly, never in rows or a grid.
-One ground plane only, seen from above: no sky, no horizon, no sun, no distant scenery.
-Fine film grain and paper texture over the whole image, including blurred areas.
-The nearest one is sharp; those behind are heavily blurred with slight motion blur in one direction.
-Flat diffuse light. Highlights are a few short white dry-brush strokes. Shadows are flat darker shapes, no soft gradients.
-Figures painted like objects: faces are flat shapes with two to four strokes for features, no detailed eyes, no realistic portrait. Adult proportions. Not a children's book, not cute.
-No text, no letters, no logos, no border.
-Aspect ratio {4:5 unless the user asks otherwise}.
-```
-
-The no-horizon and height sentences are required. Why: tested, without "no sky, no horizon" the runners got sky, sun, hills and a town three times and turned into a travel postcard; without the height limit in the sentence itself, the nearest runner filled ~90% of the frame twice.
-
 ## 4. Render
 
 If you have an image generation tool yourself (for example inside Codex), call it with the filled prompt and save the result. Otherwise:
@@ -122,7 +103,7 @@ Fail it if it does not look like the same hand as the sample: stroke size, surfa
 2. Smooth vector or airbrushed fills; no brush direction visible.
 3. Grain missing.
 4. More than one cool or one warm family (杂志: judge plates, table and ground only; food is exempt).
-5. 小插画: objects over a third of the canvas, or any blur. 杂志: fewer than 6 different items. 海报: nearest figure over half the frame height, or no blur behind.
+5. 小插画: objects over a third of the canvas, or any blur. 杂志 food table: fewer than 6 different items. 杂志 non-food: more than 3 items, or items from different moments.
 6. Cute picture-book faces or realistic portraits.
 7. Letters, logos, sky, horizon or distant scenery.
 
